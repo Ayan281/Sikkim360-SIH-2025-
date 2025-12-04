@@ -1,0 +1,870 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sikkim 360</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Fugaz+One&family=Knewave&family=Outfit:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="Sikkim360.css" />
+
+    <!-- A-Frame for 360° Tour -->
+    <script src="https://aframe.io/releases/1.4.2/aframe.min.js"></script>
+
+    <style></style>
+  </head>
+  <body>
+    <!-- Hero Section -->
+    <div class="Hero">
+      <nav class="navbar">
+        <div class="nav-logo">
+          <img src="pagoda_18912264.png" alt=" Site Logo" />
+          <p class="site-name">SIKKIM 360</p>
+        </div>
+
+        <div class="features">
+          <div
+            class="view360"
+            onclick="document.getElementById('virtual-tour').scrollIntoView({behavior:'smooth'})"
+          >
+            <p class="360para">Virtual 360</p>
+            <i class="fa-solid fa-video"></i>
+          </div>
+          <div class="Reach">
+            <p class="h2reach">How to Reach</p>
+            <i class="fa-solid fa-map-location-dot"></i>
+          </div>
+          <div class="Help_Ai">
+            <p class="h2reach">Ai Guru</p>
+            <i class="fa-solid fa-headset"></i>
+          </div>
+          <div class="events">
+            <p class="eventpara">Cultural Calendar</p>
+            <i class="fa-solid fa-calendar-days"></i>
+          </div>
+          <div class="About">
+            <p class="About-text">Digital Archives</p>
+            <i class="fa-solid fa-book"></i>
+          </div>
+        </div>
+      </nav>
+      <div class="headings">
+        <h1>Experience <span id="span_heading">Sacred Sikkim</span> in 360°</h1>
+        <p>
+          ✨ “Experience Sikkim like never before — step inside its ancient
+          monasteries through immersive AR/VR journeys, interactive 360°
+          exploration, and AI-guided cultural storytelling that brings history
+          and spirituality to life.”
+        </p>
+        <button class="explore-btn">➡️Launch Virtual Experience</button>
+      </div>
+      <video autoplay muted loop class="bg-video">
+        <source src="Sikkim_Website_Animation_Request.mp4" type="video/mp4" />
+      </video>
+    </div>
+    <!-- Virtual Tour Section  along with the card -->
+    <section id="virtual-tour">
+      <div class="m-head">
+        <h2>Virtual Monastery Tour</h2>
+        <p>
+          Step inside and experience a 360° immersive view of Sikkim’s sacred
+          monasteries.
+        </p>
+        <!-- Dropdown -->
+        <section id="monastery-navbar">
+          <div class="popular">
+            <h3 id="poph3">Popular Monastery</h3>
+            <select id="monastery-select">
+              <option value="0" id="mon1">Rumtek Monastery▼</option>
+              <option value="1" id="mon2">Pemayangtse Monastery▼</option>
+              <option value="2" id="mon3">Tashiding Monastery▼</option>
+              <option value="3" id="mon4">Ralang Monastery▼</option>
+            </select>
+          </div>
+          <div class="Sacred">
+            <h3 id="poph3">Sacred Monastery</h3>
+            <select id="monastery-select2">
+              <option value="0" id="mon5">Enchey Monastery▼</option>
+              <option value="1" id="mon6">Phodong Monastery▼</option>
+              <option value="2" id="mon7">Dubdi Monastery▼</option>
+              <option value="3" id="mon8">SanghakChoeling Monastery▼</option>
+            </select>
+          </div>
+          <div class="Underrated">
+            <h3 id="poph3">Underrated Monastery</h3>
+            <select id="monastery-select3">
+              <option value="0" id="mon9">Lingdum Monastery▼</option>
+              <option value="1" id="mon10">Labrang Monastery▼</option>
+              <option value="2" id="mon11">Kartong Monastery▼</option>
+              <option value="3" id="mon12">phodong Monastery▼</option>
+            </select>
+          </div>
+        </section>
+      </div>
+
+      <div class="VR-tour-content">
+        <!-- Left side: monastery info -->
+        <div class="p-360">
+          <h2>Rumtek Monastery</h2>
+          <p>
+            Known as the "largest" monastery in Sikkim, Rumtek is located in
+            East Sikkim, about 23 kilometers from Gangtok. Founded in 1734, it
+            serves as a primary seat of the Karma Kagyu lineage of Tibetan
+            Buddhism. It's celebrated for its unique Tibetan architecture and
+            houses rare Buddhist art, relics, and a vast collection of
+            scriptures brought from Tibet.
+          </p>
+          <!-- Button to start -->
+
+          <button id="start-tour">Start Virtual Tour</button>
+
+          <!-- ✅ Real location below card -->
+          <div class="map-container" style="margin-top: 15px">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d28573.949715960964!2d88.606!3d27.3316!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39e6a59aa7b6ebff%3A0x8f8dbf1b6ff8f3df!2sRumtek%20Monastery!5e0!3m2!1sen!2sin!4v1694431000000"
+              width="100%"
+              height="250"
+              style="border: 0; border-radius: 10px"
+              allowfullscreen
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            >
+            </iframe>
+          </div>
+        </div>
+
+        <!-- Right side: video -->
+        <div id="tour-container">
+          <div class="video360">
+            <a-scene embedded>
+              <a-assets>
+                <video
+                  id="my-360-video"
+                  src="monastery.mp4"
+                  loop="true"
+                  crossorigin="anonymous"
+                  playsinline
+                  webkit-playsinline
+                ></video>
+              </a-assets>
+
+              <a-videosphere
+                src="#my-360-video"
+                rotation="0 -90 0"
+              ></a-videosphere>
+              <a-entity camera look-controls></a-entity>
+            </a-scene>
+          </div>
+        </div>
+      </div>
+      <button id="stop-button">Stop Virtual Tour</button>
+    </section>
+    <!-- Ai monk -->
+    <section id="AiMonk">
+      <div class="searchbar">
+        <input
+          id="searchdoc"
+          type="text"
+          placeholder="Search Manuscript, documents, murals..."
+        />
+        <button>Search</button>
+      </div>
+      <h1 id="aiheading">AI Monk Chatbot-Your Virtual Monastery Guide</h1>
+      <div class="left"></div>
+      <div class="chat-container">
+        <div class="chat-header">AI Monk ChatBot</div>
+        <div class="chat-box" id="chat-box"></div>
+        <div class="chat-input">
+          <input
+            type="text"
+            id="user-input"
+            placeholder="Ask about Sikkim monasteries..."
+          />
+          <button onclick="sendMessage()">Send</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- booking section -->
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <div class="hero-text">
+          <h1 class="hero-title">
+            Discover Sacred
+            <span class="hero-title-accent">Sikkim Monasteries</span>
+          </h1>
+          <p class="hero-description">
+            Embark on a spiritual journey through ancient monasteries nestled in
+            the Himalayas
+          </p>
+        </div>
+
+        <!-- Search Form -->
+        <div class="search-form">
+          <div class="search-inputs">
+            <div class="input-group">
+              <svg
+                class="input-icon"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+              >
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              <input
+                type="text"
+                placeholder="Where to go?"
+                id="destination-input"
+              />
+            </div>
+
+            <div class="input-group">
+              <svg
+                class="input-icon"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+              >
+                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                <line x1="16" y1="2" x2="16" y2="6"></line>
+                <line x1="8" y1="2" x2="8" y2="6"></line>
+                <line x1="3" y1="10" x2="21" y2="10"></line>
+              </svg>
+              <input type="date" id="travel-date" />
+            </div>
+
+            <div class="input-group">
+              <svg
+                class="input-icon"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+              >
+                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                <circle cx="12" cy="7" r="4"></circle>
+              </svg>
+              <select id="travelers-select">
+                <option value="">Travelers</option>
+                <option value="1">1 Traveler</option>
+                <option value="2">2 Travelers</option>
+                <option value="3">3 Travelers</option>
+                <option value="4">4+ Travelers</option>
+              </select>
+            </div>
+
+            <button class="search-btn" onclick="searchTours()">
+              Find Your Adventure
+            </button>
+          </div>
+
+          <!-- Quick Options -->
+          <div class="quick-options">
+            <span class="quick-option active" onclick="filterTours('popular')"
+              >Popular Tours</span
+            >
+            <span class="quick-option" onclick="filterTours('weekend')"
+              >Weekend Getaways</span
+            >
+            <span class="quick-option" onclick="filterTours('luxury')"
+              >Luxury Escapes</span
+            >
+            <span class="quick-option" onclick="filterTours('spiritual')"
+              >Spiritual Retreats</span
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Booking Sections -->
+    <section class="booking-section">
+      <div class="container">
+        <!-- Tab Navigation -->
+        <div class="tab-navigation">
+          <div class="tab-buttons">
+            <button
+              class="tab-btn active"
+              data-tab="tours"
+              onclick="switchTab('tours')"
+            >
+              <svg
+                class="tab-icon"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+              >
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              Monastery Tours
+            </button>
+            <button
+              class="tab-btn"
+              data-tab="transport"
+              onclick="switchTab('transport')"
+            >
+              <svg
+                class="tab-icon"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+              >
+                <rect x="1" y="3" width="15" height="13"></rect>
+                <path d="m16 16 2 2 4-4"></path>
+              </svg>
+              Transport
+            </button>
+            <button
+              class="tab-btn"
+              data-tab="hotels"
+              onclick="switchTab('hotels')"
+            >
+              <svg
+                class="tab-icon"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+              >
+                <path
+                  d="M2.97 12.92A2 2 0 0 0 2 14.63v3.24a2 2 0 0 0 .97 1.71l3 1.8a2 2 0 0 0 2.06 0L12 19v-5.5l-5-3-4.03 2.42Z"
+                ></path>
+              </svg>
+              Accommodation
+            </button>
+            <button
+              class="tab-btn"
+              data-tab="attractions"
+              onclick="switchTab('attractions')"
+            >
+              <svg
+                class="tab-icon"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+              >
+                <polygon points="13,2 3,14 12,14 11,22 21,10 12,10"></polygon>
+              </svg>
+              Attractions
+            </button>
+          </div>
+        </div>
+
+        <!-- Tours Tab Content -->
+        <div id="tours-content" class="tab-content active">
+          <div class="section-header">
+            <h2>Why Book With Us?</h2>
+            <p>Authentic monastery experiences with expert local guides</p>
+          </div>
+
+          <div class="tours-grid" id="tours-grid">
+            <!-- Tours will be populated by JavaScript -->
+          </div>
+        </div>
+
+        <!-- Transport Tab Content -->
+        <div id="transport-content" class="tab-content">
+          <div class="services-grid">
+            <div
+              class="service-card clickable"
+              id="railway"
+              onclick="bookService('irctc')"
+            >
+              <div class="service-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                  <rect x="1" y="3" width="15" height="13"></rect>
+                  <path d="m16 16 2 2 4-4"></path>
+                </svg>
+              </div>
+              <div class="service-info">
+                <h3>IRCTC Train Booking</h3>
+                <p>Book trains to New Jalpaiguri & Siliguri</p>
+              </div>
+              <button class="service-btn">Book Now</button>
+            </div>
+
+            <div
+              class="service-card clickable"
+              id="redbus"
+              onclick="bookService('redbus')"
+            >
+              <div class="service-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                  <path d="M8 6v6h8V6"></path>
+                  <path d="M4 6h16v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6Z"></path>
+                </svg>
+              </div>
+              <div class="service-info">
+                <h3>RedBus Travel</h3>
+                <p>Direct buses to Gangtok & monasteries</p>
+              </div>
+              <button class="service-btn">Book Now</button>
+            </div>
+
+            <div
+              class="service-card clickable"
+              id="indigo"
+              onclick="bookService('flights')"
+            >
+              <div class="service-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                  <path
+                    d="M17.8 19.2 16 11l3.5-3.5C21 6 21 4 19 4s-2 1-3.5 2.5L11 10l-8.2-1.8c-1-.2-1.8.8-1.6 1.8L3 12l6 1 1 6 1.8 1.8c1 .2 2-.6 1.8-1.6Z"
+                  ></path>
+                </svg>
+              </div>
+              <div class="service-info">
+                <h3>Flight Booking</h3>
+                <p>Bagdogra Airport connections</p>
+              </div>
+              <button class="service-btn">Book Now</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hotels Tab Content -->
+        <div id="hotels-content" class="tab-content">
+          <div class="services-grid">
+            <div
+              id="guesthouse"
+              class="service-card clickable"
+              onclick="bookService('monastery-stays')"
+            >
+              <div class="service-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                  <path
+                    d="M2.97 12.92A2 2 0 0 0 2 14.63v3.24a2 2 0 0 0 .97 1.71l3 1.8a2 2 0 0 0 2.06 0L12 19v-5.5l-5-3-4.03 2.42Z"
+                  ></path>
+                </svg>
+              </div>
+              <div class="service-info">
+                <h3>Monastery Guesthouses</h3>
+                <p>Stay in traditional monastery accommodations</p>
+              </div>
+              <button id="hotel-booking" class="service-btn">Book Now</button>
+            </div>
+
+            <div
+              id="hotels"
+              class="service-card clickable"
+              onclick="bookService('heritage-hotels')"
+            >
+              <div class="service-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                  <path d="M3 21h18"></path>
+                  <path d="M5 21V7l8-4v18"></path>
+                  <path d="M19 21V11l-6-4"></path>
+                </svg>
+              </div>
+              <div class="service-info">
+                <h3>Heritage Hotels</h3>
+                <p>Luxury stays with mountain views</p>
+              </div>
+              <button id="hotel-booking" class="service-btn">Book Now</button>
+            </div>
+
+            <div
+              id="homestay"
+              class="service-card clickable"
+              onclick="bookService('homestays')"
+            >
+              <div class="service-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                  <path
+                    d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"
+                  ></path>
+                  <polyline points="9,22 9,12 15,12 15,22"></polyline>
+                </svg>
+              </div>
+              <div class="service-info">
+                <h3>Budget Homestays</h3>
+                <p>Authentic local family experiences</p>
+              </div>
+              <button id="hotel-booking" class="service-btn">Book Now</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Attractions Tab Content -->
+        <div id="attractions-content" class="tab-content">
+          <div class="section-header">
+            <h2>Nearby Attractions in Sikkim</h2>
+            <p>
+              Discover the natural wonders and cultural treasures beyond
+              monasteries
+            </p>
+          </div>
+
+          <div class="attractions-grid" id="attractions-grid">
+            <!-- Attractions will be populated by JavaScript -->
+          </div>
+        </div>
+
+        <!-- Trust Indicators -->
+        <div class="trust-indicators">
+          <div class="trust-item">
+            <div class="trust-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              </svg>
+            </div>
+            <p>Secure Payment</p>
+          </div>
+          <div class="trust-item">
+            <div class="trust-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                <circle cx="12" cy="7" r="4"></circle>
+              </svg>
+            </div>
+            <p>24/7 Support</p>
+          </div>
+          <div class="trust-item">
+            <div class="trust-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                <polygon
+                  points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"
+                ></polygon>
+              </svg>
+            </div>
+            <p>Best Price Guarantee</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cultural Calendar Section -->
+    <section class="calendar-section">
+      <div class="calender-container">
+        <div class="section-header">
+          <h2>Sikkim Cultural Calendar</h2>
+          <p>Experience authentic Buddhist festivals and monastery events</p>
+        </div>
+
+        <div class="calendar-layout">
+          <div class="calendar-main">
+            <div class="calendar-header">
+              <button class="calendar-nav" onclick="changeMonth(-1)">‹</button>
+              <h3 id="current-month">October 2025</h3>
+              <button class="calendar-nav" onclick="changeMonth(1)">›</button>
+            </div>
+
+            <div class="calendar-grid">
+              <div class="calendar-weekdays">
+                <div class="weekday">Sun</div>
+                <div class="weekday">Mon</div>
+                <div class="weekday">Tue</div>
+                <div class="weekday">Wed</div>
+                <div class="weekday">Thu</div>
+                <div class="weekday">Fri</div>
+                <div class="weekday">Sat</div>
+              </div>
+              <div class="calendar-days" id="calendar-days">
+                <!-- Calendar days will be populated by JavaScript -->
+              </div>
+            </div>
+          </div>
+
+          <div class="calendar-sidebar">
+            <div class="upcoming-events">
+              <h4>Upcoming Events</h4>
+              <div id="upcoming-events-list">
+                <!-- Events will be populated by JavaScript -->
+              </div>
+            </div>
+
+            <div class="festival-legend">
+              <h4>Festival Types</h4>
+              <div class="legend-item">
+                <span class="legend-color religious"></span>
+                <span>Religious Festivals</span>
+              </div>
+              <div class="legend-item">
+                <span class="legend-color cultural"></span>
+                <span>Cultural Events</span>
+              </div>
+              <div class="legend-item">
+                <span class="legend-color seasonal"></span>
+                <span>Seasonal Celebrations</span>
+              </div>
+              <div class="legend-item">
+                <span class="legend-color monastery"></span>
+                <span>Monastery Events</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Event Detail Modal -->
+    <div id="event-modal" class="modal">
+      <div class="modal-content">
+        <span class="modal-close" onclick="closeEventModal()">&times;</span>
+        <div class="modal-body" id="modal-body">
+          <!-- Event details will be populated by JavaScript -->
+        </div>
+      </div>
+    </div>
+
+    <!-- Booking Modal -->
+    <div id="booking-modal" class="modal">
+      <div class="modal-content">
+        <span class="modal-close" onclick="closeBookingModal()">&times;</span>
+        <div class="modal-body">
+          <h3>Book Your Experience</h3>
+          <form id="booking-form" class="booking-form">
+            <div class="form-group">
+              <label for="full-name">Full Name</label>
+              <input type="text" id="full-name" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" required />
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" required />
+            </div>
+            <div class="form-group">
+              <label for="check-in">Check-in Date</label>
+              <input type="date" id="check-in" required />
+            </div>
+            <div class="form-group">
+              <label for="guests">Number of Guests</label>
+              <select id="guests" required>
+                <option value="1">1 Guest</option>
+                <option value="2">2 Guests</option>
+                <option value="3">3 Guests</option>
+                <option value="4">4+ Guests</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="special-requests">Special Requests</label>
+              <textarea id="special-requests" rows="3"></textarea>
+            </div>
+            <button type="submit" class="submit-btn">Confirm Booking</button>
+          </form>
+        </div>
+      </div>
+    </div>
+    <!-- news letters and youtube vlogs section -->
+    <div class="monasteries-section">
+      <div class="background-overlay"></div>
+
+      <div class="content-wrapper">
+        <div class="info-panel">
+          <h1>SACRED SIKKIM</h1>
+          <h2>Monastery Explorer</h2>
+
+          <div class="stats-grid">
+            <div class="stat-item">
+              <div class="stat-label">Ancient Monasteries</div>
+              <div class="stat-value">200+</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-label">Buddhist Heritage</div>
+              <div class="stat-value">1000+ Years</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-label">Sacred Sites</div>
+              <div class="stat-value">50+</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-label">Pilgrimage Routes</div>
+              <div class="stat-value">15+</div>
+            </div>
+          </div>
+
+          <div class="description">
+            Discover the mystical monasteries of Sikkim through immersive vlogs,
+            detailed articles, and virtual tours. Experience the spiritual
+            journey that awaits in the land of sacred peaks and ancient wisdom.
+          </div>
+        </div>
+
+        <div class="phones-container">
+          <!-- Phone 1 - Rumtek Monastery -->
+          <div class="phone phone-1" onclick="openModal('rumtek')">
+            <div class="phone-screen" id="phone1">
+              <div class="phone-content">
+                <div
+                  class="phone-thumbnail"
+                  style="
+                    background-image: url('https://img.youtube.com/vi/ZeO3OjHRWXQ/default.jpg');
+                  "
+                >
+                  <div class="play-button">▶</div>
+                </div>
+                <button class="phone-title">Rumtek</button>
+                
+              </div>
+            </div>
+          </div>
+
+          <!-- Phone 2 - Pemayangtse -->
+          <div class="phone phone-2" onclick="openModal('pemayangtse')">
+            <div class="phone-screen" id="phone2">
+              <div class="phone-content">
+                <div
+                  class="phone-thumbnail"
+                  style="
+                    background-image: url('https://img.youtube.com/vi/9JvxfFO2a6c/default.jpg');
+                  "
+                >
+                  <div class="play-button">▶</div>
+                </div>
+                <button class="phone-title">Pemayangtse</button>
+                
+              </div>
+            </div>
+          </div>
+
+          <!-- Phone 3 - Tashiding -->
+          <div class="phone phone-3" onclick="openModal('tashiding')">
+            <div class="phone-screen" id="phone3">
+              <div class="phone-content">
+                <div
+                  class="phone-thumbnail"
+                  style="
+                    background-image: url('https://img.youtube.com/vi/XPWScZFWcZ8/default.jpg');
+                  "
+                >
+                  <div class="play-button">▶</div>
+                </div>
+                <button class="phone-title">Tashiding</button>
+                
+              </div>
+            </div>
+          </div>
+
+          <!-- Center Phone - Main Control -->
+          <div class="phone center-phone" onclick="openModal('overview')">
+            <div class="phone-screen">
+              <div class="phone-content">
+                <button class="explore-button">▶ Explore More</button>
+
+                
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modals -->
+    <div id="rumtek-modal" class="modal">
+      <div class="modal-content">
+        <span class="close" onclick="closeModal('rumtek')">&times;</span>
+        <h3>Rumtek Monastery - The Dharma Chakra Centre</h3>
+        <div class="video-container">
+          <iframe
+            width="560"
+            height="315"
+            src="https://www.youtube.com/embed/I3XbyY0Ww-U?si=bM8_7tBM5rokeo0W"
+            title="YouTube video player"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen
+          ></iframe>
+        </div>
+        <p style="color: black; font-weight: 800; font-style: italic">
+          Rumtek Monastery, also known as the Dharma Chakra Centre, is one of
+          the most significant monasteries in Sikkim. Built in the 16th century,
+          it serves as the seat of the Karmapa, the head of the Karma Kagyu
+          lineage of Tibetan Buddhism.
+        </p>
+        <p style="color: black">
+          Experience the spiritual ambiance, witness the daily prayers, and
+          explore the rich collection of Buddhist artifacts and scriptures that
+          make this monastery a must-visit destination for spiritual seekers.
+        </p>
+      </div>
+    </div>
+
+    <div id="pemayangtse-modal" class="modal">
+      <div class="modal-content">
+        <span class="close" onclick="closeModal('pemayangtse')">&times;</span>
+        <h3>Pemayangtse Monastery - Perfect Sublime Lotus</h3>
+        <div class="video-container">
+          <iframe
+            src="https://www.youtube.com/embed/9JvxfFO2a6c?si=yQ8Btrvng9XG0YM6"
+            frameborder="0"
+            allowfullscreen
+          ></iframe>
+        </div>
+        <p style="color: black; font-weight: 800; font-style: italic">
+          Pemayangtse, meaning "Perfect Sublime Lotus," is one of the oldest and
+          most important monasteries in Sikkim. Founded in 1705, it belongs to
+          the Nyingma order of Tibetan Buddhism.
+        </p>
+        <p style="color: rgb(22, 22, 22)">
+          The monastery offers breathtaking views of the Kanchenjunga range and
+          houses ancient murals, sculptures, and a seven-tiered wooden sculpture
+          depicting the heavenly palace of Guru Rinpoche.
+        </p>
+      </div>
+    </div>
+
+    <div id="tashiding-modal" class="modal">
+      <div class="modal-content">
+        <span class="close" onclick="closeModal('tashiding')">&times;</span>
+        <h3>Tashiding Monastery - The Devoted Central Glory</h3>
+        <div class="video-container">
+          <iframe
+            src="https://www.youtube.com/embed/VIGwqAcVmVw?si=rwDVU9H79dLyx0q6"
+            frameborder="0"
+            allowfullscreen
+          ></iframe>
+        </div>
+        <p style="color: black; font-weight: 800; font-style: italic">
+          Perched on a hilltop, Tashiding Monastery is considered one of the
+          holiest sites in Sikkim. The monastery is famous for its sacred Bumchu
+          ceremony held annually during the Tibetan New Year.
+        </p>
+        <p style="color: rgb(0, 0, 0)">
+          Legend says that a mere sight of this monastery cleanses one of all
+          sins. The monastery offers panoramic views of the surrounding valleys
+          and snow-capped peaks.
+        </p>
+      </div>
+    </div>
+
+    <div id="overview-modal" class="modal">
+      <div class="modal-content">
+        <span class="close" onclick="closeModal('overview')">&times;</span>
+        <h3>Sacred Sikkim - Complete Monastery Guide</h3>
+        <div class="video-container">
+          <iframe
+            src="https://www.youtube.com/embed/rvmEz9RiDZ8?si=B2G-gfR3FzzActH0"
+            frameborder="0"
+            allowfullscreen
+          ></iframe>
+        </div>
+        <p style="color: black; font-weight: 800; font-style: italic">
+          Embark on a comprehensive journey through Sikkim's most sacred
+          monasteries. This complete guide covers the spiritual significance,
+          architectural marvels, and cultural importance of each monastery.
+        </p>
+        <p style="color: black">
+          From the ancient Dubdi to the magnificent Rumtek, discover the
+          stories, legends, and spiritual practices that make Sikkim a unique
+          Buddhist destination in the Himalayas.
+        </p>
+      </div>
+    </div>
+
+    <script src="Sikkim360.js"></script>
+  </body>
+</html>
